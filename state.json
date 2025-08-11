@@ -1,0 +1,16 @@
+{
+  "metadata": {
+    "name": "RivaCoin",
+    "symbol": "RIVA",
+    "total_supply": 1110000,
+    "admin_id": "admin-001"
+  },
+  "ledger": {
+    "balances": {
+      "Riddhima": 10000,
+      "user123": 600,
+      "user456": 1600,
+      "admin-001": 1097800
+    }
+  }
+}
